@@ -1,0 +1,27 @@
+Lingo Model-Lingot
+
+123456
+
+MODEL:
+
+MAX= 100 * ΧΑΑ + 125*XAB + 115*XAC + 100*XAD + 120*XBA + 135*XBB + 115*XBC + 120*XBD +155*XCA + 150*XCB + 140XCC + 130*XCD;
+
+ΧΑΑ + ΧΑΒ + XAC + XAD <= 160;
+
+XBA + XBB + XBC + XBD <= 160;
+
+XCA+  XCB + XCC + XCD  <= 140;
+
+
+
+ΧΑΑ + ΧBA +  XCA =180;
+
+ХАВ + XBB + XCB=75;
+
+XAC + XBC + XCC = 100;
+
+XAD+ XBD+XCD=85;
+
+
+
+END
